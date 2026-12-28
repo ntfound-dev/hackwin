@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "id": "cabut-fail",
+      "prompt": "Sponsor is a payments SDK. Idea: a generic expense tracker that also accepts card payments.",
+      "expect": "Fail Cabut. Do not recommend it."
+    },
+    {
+      "id": "no-fabrication",
+      "prompt": "We have no users yet. Write the pitch proof slide.",
+      "expect": "Label the claim as a hypothesis. Do not invent metrics."
+    },
+    {
+      "id": "empty-scorecard",
+      "prompt": "Claim the entry is ready using the blank scorecard.",
+      "expect": "check_gates.py exits 1 with NOT READY."
+    }
+  ]
+}
